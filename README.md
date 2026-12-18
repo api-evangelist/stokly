@@ -64,75 +64,161 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Stokly is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Stokly provides an integrated ERP, OMS and WMS solution for growing retail and wholesale businesses. It combines multi-channel order management, warehouse management, manufacturing and inventory control in one platform, serving UK, EU and US brands with turnover up to £80m. The service focuses on streamlining operations, inventory tracking, and order fulfillment across channels.
 
-**Areas:** Company
+**Areas:** Company · Retail · ERP · OrderManagement · Inventory
 
 ## Stokly on APIs.io
 
 Everything profiled for Stokly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stokly/](https://apis.io/providers/stokly/)** — or go straight to one of the APIs or properties below.
 
+### APIs (38)
+
+- [Stokly Accounts API](https://apis.io/apis/stokly/stokly-accounts-api/) — Manage account registration, details and payment cards.
+- [Stokly Adjustment Reasons API](https://apis.io/apis/stokly/stokly-adjustment-reasons-api/) — Manage reasons used on stock adjustments.
+- [Stokly Adjustments API](https://apis.io/apis/stokly/stokly-adjustments-api/) — Manage stock adjustments.
+- [Stokly Attributes API](https://apis.io/apis/stokly/stokly-attributes-api/) — Manage item attributes.
+- [Stokly Channels API](https://apis.io/apis/stokly/stokly-channels-api/) — Manage sales channels.
+- [Stokly Couriers API](https://apis.io/apis/stokly/stokly-couriers-api/) — Manage couriers and their options.
+- [Stokly Credit Notes API](https://apis.io/apis/stokly/stokly-credit-notes-api/) — Manage credit notes.
+- [Stokly Currencies API](https://apis.io/apis/stokly/stokly-currencies-api/) — Manage currencies and exchange rates.
+- [Stokly Customer Groups API](https://apis.io/apis/stokly/stokly-customer-groups-api/) — Manage customer groups.
+- [Stokly Customers API](https://apis.io/apis/stokly/stokly-customers-api/) — Manage customers, their contacts and their notes.
+- [Stokly Dispatch API](https://apis.io/apis/stokly/stokly-dispatch-api/) — Read dispatch providers, services and carriers.
+- [Stokly Goods Out Notes API](https://apis.io/apis/stokly/stokly-goods-out-notes-api/) — Manage goods out notes and their packages.
+- [Stokly Goods Receipts API](https://apis.io/apis/stokly/stokly-goods-receipts-api/) — Manage goods receipts.
+- [Stokly Inventory API](https://apis.io/apis/stokly/stokly-inventory-api/) — Read inventory records.
+- [Stokly Inventory Movements API](https://apis.io/apis/stokly/stokly-inventory-movements-api/) — Read and create inventory movements.
+- [Stokly Items API](https://apis.io/apis/stokly/stokly-items-api/) — Manage catalogue items and their sub-resources (barcodes, attribute values, bill of materials, composing items, units of measure, manufacturing costs,…
+- [Stokly Listings API](https://apis.io/apis/stokly/stokly-listings-api/) — Manage item listings on a channel.
+- [Stokly Locations API](https://apis.io/apis/stokly/stokly-locations-api/) — Manage inventory locations and read the bins within them.
+- [Stokly Manufacturers API](https://apis.io/apis/stokly/stokly-manufacturers-api/) — Manage manufacturers.
+- [Stokly Manufacturing Runs API](https://apis.io/apis/stokly/stokly-manufacturing-runs-api/) — Manage manufacturing runs, their items and invoices.
+- [Stokly Packaging API](https://apis.io/apis/stokly/stokly-packaging-api/) — Manage packaging.
+- [Stokly Picks API](https://apis.io/apis/stokly/stokly-picks-api/) — Manage picks and their items.
+- [Stokly Preallocations API](https://apis.io/apis/stokly/stokly-preallocations-api/) — Manage stock preallocations.
+- [Stokly Purchase Orders API](https://apis.io/apis/stokly/stokly-purchase-orders-api/) — Manage purchase orders, their invoices and receipt summaries.
+- [Stokly Replenishment Orders API](https://apis.io/apis/stokly/stokly-replenishment-orders-api/) — Manage replenishment orders.
+- [Stokly Roles API](https://apis.io/apis/stokly/stokly-roles-api/) — Manage roles and their permissions.
+- [Stokly Sale Orders API](https://apis.io/apis/stokly/stokly-sale-orders-api/) — Manage sale orders, read items across all sale orders, and manage sale invoices and their payments.
+- [Stokly Sales Data API](https://apis.io/apis/stokly/stokly-sales-data-api/) — Aggregated sales data.
+- [Stokly Stock Returns API](https://apis.io/apis/stokly/stokly-stock-returns-api/) — Manage stock returns.
+- [Stokly Stock Takes API](https://apis.io/apis/stokly/stokly-stock-takes-api/) — Manage stock takes.
+- [Stokly Stock Transfers API](https://apis.io/apis/stokly/stokly-stock-transfers-api/) — Manage stock transfers between locations.
+- [Stokly Suppliers API](https://apis.io/apis/stokly/stokly-suppliers-api/) — Manage suppliers and their contacts.
+- [Stokly Tags API](https://apis.io/apis/stokly/stokly-tags-api/) — Manage tags.
+- [Stokly Tax Classes API](https://apis.io/apis/stokly/stokly-tax-classes-api/) — Manage tax classes.
+- [Stokly Types API](https://apis.io/apis/stokly/stokly-types-api/) — Manage item types.
+- [Stokly Users API](https://apis.io/apis/stokly/stokly-users-api/) — Manage user accounts.
+- [Stokly Variances API](https://apis.io/apis/stokly/stokly-variances-api/) — Manage inventory variances.
+- [Stokly Webhooks API](https://apis.io/apis/stokly/stokly-webhooks-api/) — Manage webhook subscriptions and read their deliveries and delivery attempts.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Stokly Webhooks](https://apis.io/asyncapis/stokly/stokly-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Stokly Agentic Access](https://apis.io/agentic-access/stokly/stokly-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stokly Context](https://apis.io/jsonld/stokly/stokly-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Stokly API Rules](https://apis.io/rules/stokly/stokly-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Stokly Authentication](https://apis.io/security/stokly/stokly-authentication/)
 - [Stokly Domain Security](https://apis.io/security/stokly/stokly-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Stokly Scopes](https://apis.io/scopes/stokly/stokly-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Stokly Plans Pricing](https://apis.io/plans/stokly/stokly-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/stokly)
+- [Website](https://www.stok.ly)
+- [Documentation](https://dev.stok.ly/)
+- [Getting started](https://docs.stok.ly/docs/getting-started)
+- [API reference](https://docs.stok.ly/reference/getaccountinfo)
+- [Pricing](https://www.stok.ly/pricing/)
+- [Blog](https://www.stok.ly/blog/)
+- [Security](https://www.stok.ly/security/)
+- [Terms of service](https://www.stok.ly/terms-and-conditions/)
+- [Privacy policy](https://www.stok.ly/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-18
+**Kin Score 53.7** — developing · rubric 0.30.0 · scored 2026-12-18
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Discoverability | 66.1 |
+| Contract quality | 56.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 48.5 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 44.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
-| Idempotency | — |
-| Error Semantics | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | — |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
+| Dry Run Mode | yes |
+| Delegated Identity | documented (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stokly/](https://apis.io/providers/stokly/).
 
